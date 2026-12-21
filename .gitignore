@@ -1,0 +1,29 @@
+# Terraform
+**/.terraform/*
+*.tfstate
+*.tfstate.*
+*.tfplan
+*.tfplan.*
+crash.log
+crash.*.log
+*.tfvars
+!emulator.tfvars
+.terraformrc
+terraform.rc
+
+# Credentials and secrets
+.env
+.env.*
+!.env.example
+.aws/
+*.pem
+*.key
+
+# Node
+node_modules/
+npm-debug.log*
+
+# OS/editor
+.DS_Store
+.vscode/
+.idea/

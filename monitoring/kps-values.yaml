@@ -1,0 +1,11 @@
+grafana:
+  enabled: true
+  persistence:
+    enabled: false
+
+prometheus:
+  prometheusSpec:
+    retention: 7d
+
+alertmanager:
+  enabled: true

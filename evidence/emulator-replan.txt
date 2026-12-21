@@ -1,0 +1,81 @@
+[0m[1mdata.aws_iam_policy_document.eks_node_assume_role: Reading...[0m[0m
+[0m[1maws_iam_user.dev_view: Refreshing state... [id=bedrock-dev-view][0m
+[0m[1maws_ecr_repository.services["recommendationservice"]: Refreshing state... [id=project-bedrock/recommendationservice][0m
+[0m[1mdata.aws_iam_policy_document.lbc_assume_role: Reading...[0m[0m
+[0m[1maws_ecr_repository.services["currencyservice"]: Refreshing state... [id=project-bedrock/currencyservice][0m
+[0m[1maws_iam_openid_connect_provider.github: Refreshing state... [id=arn:aws:iam::000000000000:oidc-provider/token.actions.githubusercontent.com][0m
+[0m[1maws_ecr_repository.services["shippingservice"]: Refreshing state... [id=project-bedrock/shippingservice][0m
+[0m[1maws_ecr_repository.services["checkoutservice"]: Refreshing state... [id=project-bedrock/checkoutservice][0m
+[0m[1maws_ecr_repository.services["adservice"]: Refreshing state... [id=project-bedrock/adservice][0m
+[0m[1maws_ecr_repository.services["loadgenerator"]: Refreshing state... [id=project-bedrock/loadgenerator][0m
+[0m[1mdata.aws_iam_policy_document.eks_node_assume_role: Read complete after 0s [id=2851119427][0m
+[0m[1mdata.aws_iam_policy_document.lbc_assume_role: Read complete after 0s [id=819195744][0m
+[0m[1maws_ecr_repository.services["emailservice"]: Refreshing state... [id=project-bedrock/emailservice][0m
+[0m[1maws_ecr_repository.services["paymentservice"]: Refreshing state... [id=project-bedrock/paymentservice][0m
+[0m[1maws_ecr_repository.services["cartservice"]: Refreshing state... [id=project-bedrock/cartservice][0m
+[0m[1maws_ecr_repository.services["productcatalogservice"]: Refreshing state... [id=project-bedrock/productcatalogservice][0m
+[0m[1maws_ecr_repository.services["frontend"]: Refreshing state... [id=project-bedrock/frontend][0m
+[0m[1mdata.aws_caller_identity.current: Reading...[0m[0m
+[0m[1maws_vpc.main: Refreshing state... [id=vpc-0000000000000008f][0m
+[0m[1maws_iam_role.eks_nodes: Refreshing state... [id=project-bedrock-eks-node-role][0m
+[0m[1mdata.aws_iam_policy_document.eks_assume_role: Reading...[0m[0m
+[0m[1maws_secretsmanager_secret.redis: Refreshing state... [id=arn:aws:secretsmanager:us-east-1:000000000000:secret:project-bedrock/cart-redis-rubVs9][0m
+[0m[1mdata.aws_iam_policy_document.eks_assume_role: Read complete after 0s [id=3552664922][0m
+[0m[1maws_iam_role.lbc: Refreshing state... [id=bedrock-lbc][0m
+[0m[1maws_iam_policy.lbc: Refreshing state... [id=arn:aws:iam::000000000000:policy/bedrock-lbc-policy][0m
+[0m[1mdata.aws_iam_policy_document.github_assume_role: Reading...[0m[0m
+[0m[1mdata.aws_iam_policy_document.github_assume_role: Read complete after 0s [id=1671025622][0m
+[0m[1mdata.aws_caller_identity.current: Read complete after 0s [id=000000000000][0m
+[0m[1maws_iam_user_policy_attachment.dev_readonly: Refreshing state... [id=bedrock-dev-view/arn:aws:iam::aws:policy/ReadOnlyAccess][0m
+[0m[1maws_iam_role.eks_cluster: Refreshing state... [id=project-bedrock-eks-cluster-role][0m
+[0m[1maws_iam_role.github_actions: Refreshing state... [id=bedrock-github-actions][0m
+[0m[1maws_ecr_lifecycle_policy.services["loadgenerator"]: Refreshing state... [id=project-bedrock/loadgenerator][0m
+[0m[1maws_ecr_lifecycle_policy.services["shippingservice"]: Refreshing state... [id=project-bedrock/shippingservice][0m
+[0m[1maws_ecr_lifecycle_policy.services["recommendationservice"]: Refreshing state... [id=project-bedrock/recommendationservice][0m
+[0m[1maws_ecr_lifecycle_policy.services["cartservice"]: Refreshing state... [id=project-bedrock/cartservice][0m
+[0m[1maws_ecr_lifecycle_policy.services["frontend"]: Refreshing state... [id=project-bedrock/frontend][0m
+[0m[1maws_ecr_lifecycle_policy.services["adservice"]: Refreshing state... [id=project-bedrock/adservice][0m
+[0m[1maws_ecr_lifecycle_policy.services["productcatalogservice"]: Refreshing state... [id=project-bedrock/productcatalogservice][0m
+[0m[1maws_ecr_lifecycle_policy.services["currencyservice"]: Refreshing state... [id=project-bedrock/currencyservice][0m
+[0m[1maws_ecr_lifecycle_policy.services["checkoutservice"]: Refreshing state... [id=project-bedrock/checkoutservice][0m
+[0m[1maws_ecr_lifecycle_policy.services["emailservice"]: Refreshing state... [id=project-bedrock/emailservice][0m
+[0m[1maws_ecr_lifecycle_policy.services["paymentservice"]: Refreshing state... [id=project-bedrock/paymentservice][0m
+[0m[1maws_iam_role_policy_attachment.eks_worker: Refreshing state... [id=project-bedrock-eks-node-role/arn:aws:iam::aws:policy/AmazonEKSWorkerNodePolicy][0m
+[0m[1maws_iam_role_policy_attachment.lbc: Refreshing state... [id=bedrock-lbc/arn:aws:iam::000000000000:policy/bedrock-lbc-policy][0m
+[0m[1maws_iam_role_policy_attachment.eks_ecr_read: Refreshing state... [id=project-bedrock-eks-node-role/arn:aws:iam::aws:policy/AmazonEC2ContainerRegistryReadOnly][0m
+[0m[1maws_iam_role_policy_attachment.eks_cluster_policy: Refreshing state... [id=project-bedrock-eks-cluster-role/arn:aws:iam::aws:policy/AmazonEKSClusterPolicy][0m
+[0m[1maws_iam_role_policy_attachment.eks_cni: Refreshing state... [id=project-bedrock-eks-node-role/arn:aws:iam::aws:policy/AmazonEKS_CNI_Policy][0m
+[0m[1maws_security_group.redis: Refreshing state... [id=sg-0000000000000009f][0m
+[0m[1maws_iam_role_policy_attachment.github_admin: Refreshing state... [id=bedrock-github-actions/arn:aws:iam::aws:policy/AdministratorAccess][0m
+[0m[1maws_subnet.private[0]: Refreshing state... [id=subnet-0000000000000009b][0m
+[0m[1maws_subnet.public[0]: Refreshing state... [id=subnet-00000000000000099][0m
+[0m[1maws_subnet.private[1]: Refreshing state... [id=subnet-0000000000000009d][0m
+[0m[1maws_subnet.public[1]: Refreshing state... [id=subnet-00000000000000097][0m
+[0m[1maws_internet_gateway.main: Refreshing state... [id=igw-000000000000000a1][0m
+[0m[1maws_route_table.public: Refreshing state... [id=rtb-000000000000000a3][0m
+[0m[1maws_eip.nat: Refreshing state... [id=eipalloc-000000000000000a2][0m
+[0m[1maws_elasticache_subnet_group.redis: Refreshing state... [id=bedrock-cache-subnets][0m
+[0m[1maws_eks_cluster.main: Refreshing state... [id=project-bedrock-cluster][0m
+[0m[1maws_route_table_association.public[0]: Refreshing state... [id=rtbassoc-000000000000000a9][0m
+[0m[1maws_route_table_association.public[1]: Refreshing state... [id=rtbassoc-000000000000000a8][0m
+[0m[1maws_nat_gateway.main: Refreshing state... [id=nat-000000000000000ab][0m
+[0m[1maws_elasticache_cluster.redis: Refreshing state... [id=bedrock-cart-redis][0m
+[0m[1maws_eks_access_entry.dev_view: Refreshing state... [id=project-bedrock-cluster:arn:aws:iam::000000000000:user/bedrock-dev-view][0m
+[0m[1maws_eks_access_policy_association.github_actions: Refreshing state... [id=project-bedrock-cluster#arn:aws:iam::000000000000:role/bedrock-github-actions#arn:aws:eks::aws:cluster-access-policy/AmazonEKSClusterAdminPolicy][0m
+[0m[1maws_eks_node_group.main: Refreshing state... [id=project-bedrock-cluster:bedrock-nodes][0m
+[0m[1maws_eks_access_policy_association.dev_view: Refreshing state... [id=project-bedrock-cluster#arn:aws:iam::000000000000:user/bedrock-dev-view#arn:aws:eks::aws:cluster-access-policy/AmazonEKSViewPolicy][0m
+[0m[1maws_eks_access_entry.github_actions: Refreshing state... [id=project-bedrock-cluster:arn:aws:iam::000000000000:role/bedrock-github-actions][0m
+[0m[1maws_eks_pod_identity_association.lbc: Refreshing state... [id=a-58vuafeghl38zhsy3][0m
+[0m[1maws_route_table.private: Refreshing state... [id=rtb-000000000000000ad][0m
+[0m[1maws_route_table_association.private[1]: Refreshing state... [id=rtbassoc-000000000000000ae][0m
+[0m[1maws_route_table_association.private[0]: Refreshing state... [id=rtbassoc-000000000000000af][0m
+[0m[1maws_secretsmanager_secret_version.redis: Refreshing state... [id=arn:aws:secretsmanager:us-east-1:000000000000:secret:project-bedrock/cart-redis-rubVs9|terraform-dAQWIAv1hoCGkiOAiZR7GchY4q][0m
+[0m[1maws_eks_addon.addons["eks-pod-identity-agent"]: Refreshing state... [id=project-bedrock-cluster:eks-pod-identity-agent][0m
+[0m[1maws_eks_addon.addons["kube-proxy"]: Refreshing state... [id=project-bedrock-cluster:kube-proxy][0m
+[0m[1maws_eks_addon.addons["coredns"]: Refreshing state... [id=project-bedrock-cluster:coredns][0m
+[0m[1maws_eks_addon.addons["vpc-cni"]: Refreshing state... [id=project-bedrock-cluster:vpc-cni][0m
+
+[0m[1m[32mNo changes.[0m[1m Your infrastructure matches the configuration.[0m
+
+[0mTerraform has compared your real infrastructure against your configuration
+and found no differences, so no changes are needed.

@@ -1,0 +1,82 @@
+=== TERRAFORM OUTPUTS ===
+cluster_endpoint = "https://127.0.0.1:39371"
+cluster_name = "project-bedrock-cluster"
+ecr_repository_prefix = "000000000000.dkr.ecr.us-east-1.amazonaws.com/project-bedrock"
+github_actions_role_arn = "arn:aws:iam::000000000000:role/bedrock-github-actions"
+redis_endpoint = "127.0.129.183:6379"
+redis_secret_name = "project-bedrock/cart-redis"
+region = "us-east-1"
+vpc_id = "vpc-0000000000000008f"
+
+=== TERRAFORM STATE ===
+data.aws_caller_identity.current
+data.aws_iam_policy_document.eks_assume_role
+data.aws_iam_policy_document.eks_node_assume_role
+data.aws_iam_policy_document.github_assume_role
+data.aws_iam_policy_document.lbc_assume_role
+aws_ecr_lifecycle_policy.services["adservice"]
+aws_ecr_lifecycle_policy.services["cartservice"]
+aws_ecr_lifecycle_policy.services["checkoutservice"]
+aws_ecr_lifecycle_policy.services["currencyservice"]
+aws_ecr_lifecycle_policy.services["emailservice"]
+aws_ecr_lifecycle_policy.services["frontend"]
+aws_ecr_lifecycle_policy.services["loadgenerator"]
+aws_ecr_lifecycle_policy.services["paymentservice"]
+aws_ecr_lifecycle_policy.services["productcatalogservice"]
+aws_ecr_lifecycle_policy.services["recommendationservice"]
+aws_ecr_lifecycle_policy.services["shippingservice"]
+aws_ecr_repository.services["adservice"]
+aws_ecr_repository.services["cartservice"]
+aws_ecr_repository.services["checkoutservice"]
+aws_ecr_repository.services["currencyservice"]
+aws_ecr_repository.services["emailservice"]
+aws_ecr_repository.services["frontend"]
+aws_ecr_repository.services["loadgenerator"]
+aws_ecr_repository.services["paymentservice"]
+aws_ecr_repository.services["productcatalogservice"]
+aws_ecr_repository.services["recommendationservice"]
+aws_ecr_repository.services["shippingservice"]
+aws_eip.nat
+aws_eks_access_entry.dev_view
+aws_eks_access_entry.github_actions
+aws_eks_access_policy_association.dev_view
+aws_eks_access_policy_association.github_actions
+aws_eks_addon.addons["coredns"]
+aws_eks_addon.addons["eks-pod-identity-agent"]
+aws_eks_addon.addons["kube-proxy"]
+aws_eks_addon.addons["vpc-cni"]
+aws_eks_cluster.main
+aws_eks_node_group.main
+aws_eks_pod_identity_association.lbc
+aws_elasticache_cluster.redis
+aws_elasticache_subnet_group.redis
+aws_iam_openid_connect_provider.github
+aws_iam_policy.lbc
+aws_iam_role.eks_cluster
+aws_iam_role.eks_nodes
+aws_iam_role.github_actions
+aws_iam_role.lbc
+aws_iam_role_policy_attachment.eks_cluster_policy
+aws_iam_role_policy_attachment.eks_cni
+aws_iam_role_policy_attachment.eks_ecr_read
+aws_iam_role_policy_attachment.eks_worker
+aws_iam_role_policy_attachment.github_admin
+aws_iam_role_policy_attachment.lbc
+aws_iam_user.dev_view
+aws_iam_user_policy_attachment.dev_readonly
+aws_internet_gateway.main
+aws_nat_gateway.main
+aws_route_table.private
+aws_route_table.public
+aws_route_table_association.private[0]
+aws_route_table_association.private[1]
+aws_route_table_association.public[0]
+aws_route_table_association.public[1]
+aws_secretsmanager_secret.redis
+aws_secretsmanager_secret_version.redis
+aws_security_group.redis
+aws_subnet.private[0]
+aws_subnet.private[1]
+aws_subnet.public[0]
+aws_subnet.public[1]
+aws_vpc.main

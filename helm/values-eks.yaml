@@ -1,0 +1,12 @@
+images:
+  repository: 557690603671.dkr.ecr.us-east-1.amazonaws.com/project-bedrock
+  tag: "v0.10.7"
+
+cartDatabase:
+  type: redis
+  connectionString: "bedrock-cart-redis.gijcwo.0001.use1.cache.amazonaws.com:6379"
+  inClusterRedis:
+    create: false
+
+frontend:
+  externalService: false
